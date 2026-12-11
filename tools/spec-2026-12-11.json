@@ -1,0 +1,10 @@
+[
+ {"file":"121_cashflow_problem_blunt.png","kind":"standard","eyebrow":"Sound familiar?","headline":"Busy month. Not much in the bank.","accent":"orange"},
+ {"file":"122_cashflow_problem_scenario.png","kind":"standard","eyebrow":"Monday morning","headline":"The client said yes on Friday. The deposit request never went out.","accent":"orange"},
+ {"file":"123_cashflow_problem_persona.png","kind":"standard","eyebrow":"The crew's view","headline":"The crew knows the stage is done. Whoever raises the claim hasn't heard yet.","accent":"orange"},
+ {"file":"124_cashflow_problem_costofinaction.png","kind":"standard","eyebrow":"The cost of letting it sit","headline":"The longer money owed goes unchased, the harder the phone call gets.","accent":"orange"},
+ {"file":"125_cashflow_solution_contrast.png","kind":"standard","eyebrow":"With Eazybizman","headline":"Every deposit, claim and invoice is tracked on the job it belongs to.","accent":"white"},
+ {"file":"126_cashflow_solution_outcome.png","kind":"standard","eyebrow":"What changes","headline":"Checking who owes you is a quick look, not an afternoon in a spreadsheet.","accent":"white"},
+ {"file":"127_cashflow_solution_beforeafter.png","kind":"beforeafter","eyebrow":"Before and after","headline":"The quote is accepted. Then what?","before":"The deposit request waits until someone remembers to send it.","after":"The deposit sits on the job from the start, tracked until it's paid."},
+ {"file":"128_cashflow_pipeline_cta.png","kind":"cta","eyebrow":"Get started","headline":"Know what every job still owes you.","button":"Book a demo"}
+]
