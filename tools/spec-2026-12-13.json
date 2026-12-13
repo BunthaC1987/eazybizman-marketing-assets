@@ -1,0 +1,10 @@
+[
+ {"file": "129_margin_problem_blunt.png", "kind": "standard", "eyebrow": "Sound familiar?", "headline": "Winning the job takes all the effort. Checking it kept its margin takes none.", "accent": "orange"},
+ {"file": "130_margin_problem_scenario.png", "kind": "standard", "eyebrow": "Ordering materials", "headline": "The supplier's price moved after you quoted. Your price didn't.", "accent": "orange"},
+ {"file": "131_margin_problem_persona.png", "kind": "standard", "eyebrow": "The crew's view", "headline": "The crew knows the job ran an extra day. The estimate never finds out.", "accent": "orange"},
+ {"file": "132_margin_problem_costofinaction.png", "kind": "standard", "eyebrow": "The cost of guessing", "headline": "Without the check, your best jobs and your worst jobs look the same on paper.", "accent": "orange"},
+ {"file": "133_margin_solution_contrast.png", "kind": "standard", "eyebrow": "With Eazybizman", "headline": "The price you won the job at is the price you deliver against.", "accent": "white"},
+ {"file": "134_margin_solution_outcome.png", "kind": "standard", "eyebrow": "What changes", "headline": "No waiting for the final invoice to find out how the job went.", "accent": "white"},
+ {"file": "135_margin_solution_beforeafter.png", "kind": "beforeafter", "eyebrow": "Before and after", "headline": "One job. Two moments to find the overrun.", "before": "At the end, after the invoice is out and the money is spent.", "after": "During the job, while real costs track against the estimate."},
+ {"file": "136_margin_pipeline_cta.png", "kind": "cta", "eyebrow": "Get started", "headline": "Check one finished job against what you estimated.", "button": "Run the free Margin Leak Check"}
+]

@@ -6,10 +6,10 @@
     "field_data",
     "cash_flow"
   ],
-  "last_theme": "cash_flow",
-  "last_batch_range": "121-128",
-  "last_run_date": "2026-12-11",
-  "next_theme": "lost_margin",
-  "next_batch_range": "129-136",
-  "note": "2026-12-11: cash-flow batch 121-128 drafted for the week of 14 Dec (CTA Book a demo). The cash-flow batch for the week of 7 Dec (PR #18, images 113-120) was never merged and its week has passed, so cash flow was run again and numbering skipped 113-120 to avoid clashing with PR #18. Next: lost_margin 129-136 for the week of 21 Dec."
+  "last_theme": "lost_margin",
+  "last_batch_range": "129-136",
+  "last_run_date": "2026-12-13",
+  "next_theme": "slow_quoting",
+  "next_batch_range": "137-144",
+  "note": "2026-12-13: lost-margin batch 129-136 (drafted in the vault on 12 Dec as 121-128, renumbered) for the week of 21 Dec, CTA Margin Leak Check; cash flow 121-128 ran the week of 14 Dec. Next: slow_quoting 137-144 for the week of 28 Dec."
 }
